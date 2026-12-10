@@ -3,8 +3,10 @@
 This project analyses the 2019 CrossFit Games using Excel, Power Query, the Data Model, and DAX. It looks at athlete countries, age, BMI, women's results by country, gyms, and workout wins. Data: athlete profiles and workout scores for 2019, including height, weight, gym, nationality, overall rank, and per-workout results.
 
 
-![Dashboard summary](summary.png-2.png)
-The dashboard shows four of the six analyses; all six findings are in the table below
+<img width="1280" height="720" alt="summary png" src="https://github.com/user-attachments/assets/2dcea4fb-c8a4-4d25-9e86-d801575fd1b7" />
+
+
+The dashboard shows four of the six analyses; all six findings are in the table below.
 
 
 ## Questions answered
